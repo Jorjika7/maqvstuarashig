@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>მაქვს შიგ?</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#111;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.box{
+    text-align:center;
+    background:#222;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 20px #000;
+}
+
+h1{
+    font-size:40px;
+}
+
+button{
+    margin:10px;
+    padding:15px 35px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.yes{
+    background:#00c853;
+    color:white;
+}
+
+.no{
+    background:#d50000;
+    color:white;
+}
+
+#result{
+    margin-top:20px;
+    font-size:24px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h1>მაქვს შიგ?</h1>
+
+<button class="yes" onclick="yes()">მაქვს</button>
+<button class="no" onclick="no()">არ მაქვს</button>
+
+<div id="result"></div>
+</div>
+
+<script>
+function yes(){
+    document.getElementById("result").innerHTML="😂 კარგია!";
+}
+
+function no(){
+    document.getElementById("result").innerHTML="😅 მერე მოაგვარე!";
+}
+</script>
+
+</body>
+</html>
